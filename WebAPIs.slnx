@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Design_Patterns/">
+    <Project Path="ChainResponsibityPattern/ChainResponsibityPattern.csproj" />
+  </Folder>
+</Solution>

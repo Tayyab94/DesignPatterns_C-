@@ -1,0 +1,14 @@
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\bin\Debug\net10.0\ChainResponsibityPattern.exe
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\bin\Debug\net10.0\ChainResponsibityPattern.deps.json
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\bin\Debug\net10.0\ChainResponsibityPattern.runtimeconfig.json
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\bin\Debug\net10.0\ChainResponsibityPattern.dll
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\bin\Debug\net10.0\ChainResponsibityPattern.pdb
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ChainResponsibityPattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ChainResponsibityPattern.AssemblyInfoInputs.cache
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ChainResponsibityPattern.AssemblyInfo.cs
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ChainResponsibityPattern.csproj.CoreCompileInputs.cache
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ChainResponsibityPattern.dll
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\refint\ChainResponsibityPattern.dll
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ChainResponsibityPattern.pdb
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ChainResponsibityPattern.genruntimeconfig.cache
+C:\Users\tayya\source\Repos\WebAPIs\ChainResponsibityPattern\obj\Debug\net10.0\ref\ChainResponsibityPattern.dll
