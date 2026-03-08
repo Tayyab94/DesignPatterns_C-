@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChainResponsibityPattern")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d2da7ce88bdadea78cedcc0b4a025e8931e969d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChainResponsibityPattern")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChainResponsibityPattern")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

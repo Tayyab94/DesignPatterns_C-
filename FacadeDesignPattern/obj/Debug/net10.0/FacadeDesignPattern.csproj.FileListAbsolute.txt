@@ -1,0 +1,15 @@
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\bin\Debug\net10.0\FacadeDesignPattern.exe
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\bin\Debug\net10.0\FacadeDesignPattern.deps.json
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\bin\Debug\net10.0\FacadeDesignPattern.runtimeconfig.json
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\bin\Debug\net10.0\FacadeDesignPattern.dll
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\bin\Debug\net10.0\FacadeDesignPattern.pdb
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.AssemblyInfoInputs.cache
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.AssemblyInfo.cs
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.csproj.CoreCompileInputs.cache
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.sourcelink.json
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.dll
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\refint\FacadeDesignPattern.dll
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.pdb
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\FacadeDesignPattern.genruntimeconfig.cache
+C:\Users\tayya\source\Repos\WebAPIs\FacadeDesignPattern\obj\Debug\net10.0\ref\FacadeDesignPattern.dll

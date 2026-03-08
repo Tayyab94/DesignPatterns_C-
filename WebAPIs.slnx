@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Design_Patterns/">
     <Project Path="ChainResponsibityPattern/ChainResponsibityPattern.csproj" />
+    <Project Path="FacadeDesignPattern/FacadeDesignPattern.csproj" Id="ac5c1720-b06c-4fd2-b2c1-b273703edf8d" />
   </Folder>
 </Solution>
